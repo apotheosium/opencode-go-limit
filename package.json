@@ -1,0 +1,51 @@
+{
+  "name": "opencode-go-limit",
+  "version": "1.0.0",
+  "description": "OpenCode Go allowance gauges in the TUI sidebar: rolling, weekly and monthly usage as circular speedometers.",
+  "type": "module",
+  "license": "MIT",
+  "author": "apotheosium <ilyashkin2003@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apotheosium/opencode-go-limit.git"
+  },
+  "homepage": "https://github.com/apotheosium/opencode-go-limit#readme",
+  "bugs": {
+    "url": "https://github.com/apotheosium/opencode-go-limit/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "go",
+    "usage",
+    "limits"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.tsx"
+  },
+  "files": [
+    "src",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.4.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  }
+}
